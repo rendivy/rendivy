@@ -1,7 +1,7 @@
 
 
 
-### Higher-IT School  :black_large_square:
+## Higher IT School
 ![snake gif](https://github.com/YuraYangel/YuraYangel/blob/output/github-contribution-grid-snake-dark.svg)
 
 
